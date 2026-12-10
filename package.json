@@ -1,7 +1,7 @@
 {
   "name": "grunt-html-snapshots",
   "description": "The grunt task for html-snapshots",
-  "version": "11.0.0",
+  "version": "11.1.0",
   "homepage": "https://github.com/localnerve/grunt-html-snapshots",
   "author": {
     "name": "Alex Grant",
@@ -29,7 +29,7 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "html-snapshots": "^7.0.0"
+    "html-snapshots": "^7.1.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -42,9 +42,9 @@
   "overrides": {
     "tap": "^21.8.1",
     "request": "npm:@cypress/request@4.0.1",
-    "minimatch": "^11.0.10",
+    "minimatch": "^11.0.12",
     "lodash": "^4.18.1",
-    "glob": "^15.0.0",
+    "glob": "^15.0.3",
     "argparse": "^3.0.4",
     "pacote": "^22.0.2"
   },
