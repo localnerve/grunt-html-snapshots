@@ -42,7 +42,7 @@
   "overrides": {
     "tap": "^21.8.2",
     "request": "npm:@cypress/request@4.0.1",
-    "minimatch": "^11.0.18",
+    "minimatch": "^11.0.31",
     "lodash": "^4.18.1",
     "glob": "^15.0.8",
     "argparse": "^3.0.5",
